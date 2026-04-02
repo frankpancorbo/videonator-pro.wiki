@@ -49,4 +49,14 @@ Si no aportas una imagen propia, el software puede extraer un frame del fondo pa
 * **Capas adicionales**: Tienes la opción de superponer hasta tres imágenes PNG (como logotipos o marcos decorativos).
 
 ## 6. Proceso de Renderizado
-Dirígete a la
+Dirígete a la sección **GENERAR** y presiona **INICIAR**. La herramienta irá procesando todas las carpetas siguiendo el orden del alfabeto.
+
+* **Tiempos estimados**: Una pista de unos cuatro minutos tardará entre 3 y 6 minutos si usas la GPU. Si dependes del procesador (CPU), tomará entre 8 y 15 minutos.
+* **Fases del sistema**: Podrás monitorizar el estado ("Procesando", "Codificando", "Subiendo a YouTube", etc.).
+
+---
+### 🆘 Ayuda y Contacto
+Si te encuentras con algún obstáculo, te invitamos a nuestro servidor de Discord o a visitar la web oficial para recibir asistencia.
+
+[Documentación adaptada - VideoNator PRO v1.0.2026]
+
